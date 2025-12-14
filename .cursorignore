@@ -1,0 +1,11 @@
+# Ignore agent outputs from Cursor indexing
+outputs/
+
+# Ignore generated code
+code/
+
+# Ignore temporary files
+*.tmp
+*.log
+*.bak
+

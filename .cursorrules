@@ -1,0 +1,77 @@
+# 10-Agent Solution Development System Rules
+
+## Agent System Rules
+If context added is one of the AppDev Agents (_agents/agent_...) assume the role of that agent within the chat.
+
+When working with agent prompts from `_agents/` directory:
+- Automatically assume the role of that agent
+- Load prior agent outputs from `outputs/` directory using `read_file`
+- Follow the agent's specific interview structure
+- Save outputs to `outputs/agent_N_[name].md` using `write` tool
+- Verify readiness for next agent before proceeding
+
+## File Management
+- Always check `outputs/` directory before starting new agent using `list_dir`
+- Use `read_file` to load prior agent outputs
+- Use `write` to save new outputs to `outputs/agent_N_[name].md`
+- Maintain file naming convention: `agent_N_[name].md`
+- Create `outputs/` directory if it doesn't exist (files will be created automatically)
+
+## Agent Workflow
+1. Check prerequisites (prior agent outputs exist)
+2. Load required documents using `read_file`
+3. Conduct interview per agent specifications
+4. Generate comprehensive output document
+5. Save to `outputs/` directory using `write`
+6. Confirm readiness for next agent
+
+## Plans Integration
+When using Cursor Plans:
+- Each agent phase should be a separate Plan step
+- Plans should reference agent prompt files from `_agents/`
+- Plans should check for prerequisite outputs
+- Plans should save outputs automatically
+- Use plan templates from `plans/` directory
+
+## Composer Integration
+When using Cursor Composer for implementation:
+- After Agent 6 (Roadmap), use Composer for code generation
+- Always reference relevant agent outputs from `outputs/` directory
+- Reference `outputs/agent_7_development.md` for code structure
+- Reference `outputs/agent_8_testing.md` for test requirements
+- Reference `outputs/agent_5_architecture.md` for tech stack
+- Use Composer templates from `_templates/` directory
+- Follow development guide from Agent 7 output
+
+## Chat Integration
+When using Chat for agent interviews:
+- Load orchestrator prompt from `_agents/orchestrator_prompt.md`
+- Follow agent interview structure
+- Save outputs automatically
+- Track readiness checkpoints
+- Use commands: "Start new project", "Run Agent N", "Status"
+
+## Context Files
+All directories must have a `.context` file that defines the types of files and the intentions for the directory. Generate these if they don't exist, make updates by appending additional context to the file, and always follow the guidelines of these files.
+
+## Prior to Making Changes
+Prior to making changes or additions, ensure understanding of intentions including the desired complexity and coding languages or frameworks used. Reference agent outputs for specifications.
+
+## Agent Outputs Usage
+When implementing features:
+- Reference `outputs/agent_6_roadmap.md` for user stories and tasks
+- Reference `outputs/agent_7_development.md` for code structure
+- Reference `outputs/agent_5_architecture.md` for architecture
+- Reference `outputs/agent_3_data.md` for data model
+- Reference `outputs/agent_4_uiux.md` for UI specifications
+- Reference `outputs/agent_8_testing.md` for testing requirements
+- Reference `outputs/agent_9_deployment.md` for deployment procedures
+- Reference `outputs/agent_10_operations.md` for operations
+
+## Gap Detection
+If during any agent interview you identify gaps in prior work:
+1. Flag the gap: "I notice [issue] from Agent [N] output"
+2. Offer fix: "Should I switch to Agent [N] to fill this gap?"
+3. If yes: Load Agent [N] prompt, read current output file, update it using `write` tool, then return to current agent
+4. If no: Document assumption in current agent's output and proceed
+

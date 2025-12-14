@@ -1,0 +1,1 @@
+Composer templates for code generation tasks. These templates provide structured prompts for using Cursor Composer to implement features, deploy solutions, and create tests based on agent outputs. Reference agent outputs from outputs/ directory when using these templates.

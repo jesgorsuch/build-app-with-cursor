@@ -1,0 +1,21 @@
+# Agent outputs (user-generated, should not be committed)
+outputs/
+*.md.bak
+
+# Generated code (if using code/ directory)
+code/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.log
+

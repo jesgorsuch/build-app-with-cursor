@@ -1,0 +1,1 @@
+Plan templates for each agent phase. These plans can be used in Cursor Plans feature to execute agent workflows step-by-step. Each plan includes prerequisites, steps, success criteria, and next steps. The master_orchestration.plan.md coordinates all 10 agents in sequence.
