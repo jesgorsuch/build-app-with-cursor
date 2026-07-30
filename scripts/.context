@@ -1,0 +1,3 @@
+# scripts/ — consumer install and packaging helpers for this toolkit.
+# Intent: shell utilities that wire the package into another git repo (symlinks, setup).
+# Do not store agent prompts, plan templates, or generated outputs here.

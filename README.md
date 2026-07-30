@@ -6,6 +6,12 @@ A comprehensive 10-agent system that guides you from initial business discovery 
 
 This system transforms business requirements into a fully operational solution through 10 specialized AI agents. Each agent builds on prior work, ensuring consistency and completeness throughout the entire development lifecycle.
 
+## 📦 Use in another git repo
+
+Add this toolkit as a **versioned git submodule**, pin a release tag, and update when you want newer agents/templates.
+
+See **[CONSUMING.md](CONSUMING.md)** for add / pin / update / clone instructions. Current version: [`VERSION`](VERSION) · [`CHANGELOG.md`](CHANGELOG.md)
+
 ## 🚀 Quick Start
 
 ### Option 1: Use the Orchestrator (Recommended)
@@ -57,9 +63,13 @@ Agent 10: Operations (15-20 min)
 ```
 build-app/
 ├── README.md                          # This file
+├── CONSUMING.md                       # Submodule install / pin / update guide
+├── VERSION                            # Semver version (no v prefix)
+├── CHANGELOG.md                       # Release history
 ├── .cursorrules                       # Cursor IDE rules (enhanced)
 ├── CURSOR_INTEGRATION_GUIDE.md        # Cursor features integration guide
-├── PROPOSAL_STREAMLINE_GUIDE.md       # Proposal document
+├── scripts/
+│   └── install-into-repo.sh           # Link package into a consumer repo
 ├── _agents/                           # Agent prompts
 │   ├── agent_1_discovery_prompt.md
 │   ├── agent_2_workflow_prompt.md
@@ -122,6 +132,7 @@ build-app/
 **Start Here:**
 - **[Getting Started](GETTING_STARTED.md)**: Quick introduction and first steps ⭐
 - **[Setup Checklist](SETUP_CHECKLIST.md)**: Pre-flight checks before starting
+- **[Consuming in another repo](CONSUMING.md)**: Git submodule pin / update guide
 
 **Guides:**
 - **[Cursor Integration Guide](CURSOR_INTEGRATION_GUIDE.md)**: How to use Cursor Plans, Composer, and Chat
@@ -130,6 +141,7 @@ build-app/
 - **[Quick Reference](_agents/quick_reference.md)**: Quick reference card
 - **[Project Instructions](_agents/PROJECT_INSTRUCTIONS.md)**: Detailed usage instructions
 - **[Orchestrator](_agents/orchestrator_prompt.md)**: Single-chat orchestrator guide
+- **[Changelog](CHANGELOG.md)**: Version history
 
 ## 🎯 Cursor Features Integration
 
